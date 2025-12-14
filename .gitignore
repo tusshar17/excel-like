@@ -1,0 +1,81 @@
+# ======================
+# Python
+# ======================
+__pycache__/
+*.py[cod]
+*$py.class
+
+# Virtual environments
+.env
+.venv
+venv/
+ENV/
+env/
+
+# Python packaging
+*.egg-info/
+dist/
+build/
+
+# ======================
+# FastAPI / Uvicorn
+# ======================
+*.log
+logs/
+uvicorn.log
+
+# ======================
+# Environment & Secrets
+# ======================
+.env.*
+!.env.example
+
+# ======================
+# Databases
+# ======================
+*.sqlite3
+*.db
+
+# ======================
+# Cache & Background Tasks
+# ======================
+.celery/
+redis_dump.rdb
+
+# ======================
+# Testing
+# ======================
+.pytest_cache/
+.coverage
+htmlcov/
+.tox/
+
+# ======================
+# Mypy / Type checking
+# ======================
+.mypy_cache/
+.dmypy.json
+
+# ======================
+# Jupyter
+# ======================
+.ipynb_checkpoints/
+
+# ======================
+# IDEs & Editors
+# ======================
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# ======================
+# OS files
+# ======================
+.DS_Store
+Thumbs.db
+
+# ======================
+# Docker
+# ======================
+docker-compose.override.yml
